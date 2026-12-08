@@ -4,6 +4,8 @@ A Python-based operations tool originally developed for Michigan Math and Scienc
 
 **Portfolio demonstration only.** The sample contains 90 fictional student records (30 per session). All included student names, contact details, dates, flight examples, and notes are fictional. No official travel spreadsheet, actual student records, credentials, or private links are included. This is an independently packaged work sample, not an official University distribution.
 
+[Download the sample Excel workbook](sample_output/demo_airport_matrix.xlsx)
+
 ## Why it was created
 
 Creating airport matrices manually requires staff to sort travel responses, standardize inconsistent airline and flight information, identify the correct terminal, group travelers, and calculate pickup timing. The goal was to reduce repetitive administrative work while keeping important transportation decisions with staff.
