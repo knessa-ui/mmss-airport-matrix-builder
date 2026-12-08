@@ -21,7 +21,8 @@ Creating airport matrices manually requires staff to sort travel responses, stan
 
 ## AI-assisted development
 
-I used AI throughout the development process to help translate staff requirements into Python code, troubleshoot errors, refine data validation rules, and test different scenarios. I also used AI to explore potential API integrations for live flight tracking. My goal was to build a reliable, reusable tool that reduces manual work while allowing staff to review and verify the results before making transportation decisions. While AI supported the development process, the matrix builder itself uses rule-based Python automation. The version included in this repository uses fictional data to protect student confidentiality.
+I used AI-assisted coding and iteration to help translate the operational requirements into Python logic, build spreadsheet-generation routines, and explore approaches to flight-data integration. The project illustrates how AI-supported development can turn a repetitive operational workflow into a reusable tool. The matrix itself is deterministic Python automation; it is not an autonomous AI agent. The attached demo is a portfolio-safe adaptation of the original project, not a new production system. 
+
 ## Quick start
 
 Requires Python 3 and openpyxl.
