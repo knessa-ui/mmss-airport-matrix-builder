@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+*.key
+*.pem
+credentials*
+private_data/
+private_output/
+*.csv
+*.xlsx
+!sample_data/demo_travel_responses.csv
+!sample_output/demo_airport_matrix.xlsx
+.DS_Store
