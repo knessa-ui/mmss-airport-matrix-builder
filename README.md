@@ -21,8 +21,7 @@ Creating airport matrices manually requires staff to sort travel responses, stan
 
 ## AI-assisted development
 
-I used AI-assisted coding and iteration to help translate the operational requirements into Python logic, build spreadsheet-generation routines, and explore approaches to flight-data integration. The project illustrates how AI-supported development can turn a repetitive operational workflow into a reusable tool. The matrix itself is deterministic Python automation; it is not an autonomous AI agent. The attached demo is a portfolio-safe adaptation of the original project, not a new production system.
-
+I used AI throughout the development process to help translate staff requirements into Python code, troubleshoot errors, refine data validation rules, and test different scenarios. I also used AI to explore potential API integrations for live flight tracking. My goal was to build a reliable, reusable tool that reduces manual work while allowing staff to review and verify the results before making transportation decisions. While AI supported the development process, the matrix builder itself uses rule-based Python automation. The version included in this repository uses fictional data to protect student confidentiality.
 ## Quick start
 
 Requires Python 3 and openpyxl.
@@ -43,15 +42,9 @@ Open the example workbook in Excel. Start with **Summary**, then **Review Flags*
 | Arrival / Departure Flight Trackers | Grouped flights; manual status and update fields |
 | Session 1, 2, 3 Arrival / Departure Matrices | Six scheduling sheets for staff |
 
-## Development status and limitations
+## Development Status and Limitations
 
-- **Core matrix builder:** implemented; fictional sample and regression tests included.
-- **Live flight status:** still in development. The original workbook contains status and update fields, but does not call a live flight API. A later separate Google Apps Script/AeroDataBox prototype was explored; production integration and accuracy validation remain unfinished.
-- **Departure shuttle timing:** intentionally manual. The original guidance was 2 hours 30 minutes for domestic flights and 3 hours 30 minutes for international flights; staff should confirm current requirements.
-- **Terminal mapping:** reflects the original project configuration and must be checked against current airport/operating-airline information before real use.
-- **Human oversight:** review flagged rows and confirm flight details, departure dates and times, and van assignments before use. Ambiguous flight records are not verified live, and tracker grouping is not a substitute for checking the original records.
-- **Data privacy:** never make confidential student spreadsheets public. Use approved local exports and authorized systems; keep real datasets and outputs outside this repository. The public-link input is for non-confidential demonstrations only.
-
-## Portfolio copy changes
-
-The supplied historical script was preserved as the basis of this copy. Minor corrections include an empty default Sheet link, chronological sorting, handling abbreviated multi-leg flight entries, carrier/flight mismatch flags, explicit dates for prior-day pickup times, and treating incoming Excel-formula-like strings as text. Fictional sample data, generated output, tests, and privacy-safe documentation were added for demonstration. No live API integration was added.
+- **Core functionality:** The matrix builder is functional and generates a complete Excel workbook from CSV or Google Sheets inputs.
+- **Live flight tracking:** Currently exploring API integrations to retrieve flight updates and reduce manual status checks.
+- **Manual review:** Staff remain responsible for confirming flagged records, departure shuttle times, van assignments, and flight status.
+- **Data privacy:** All sample records and generated outputs in this repository are fictional to protect student confidentiality. Actual student records must remain within authorized systems.
